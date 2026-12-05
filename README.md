@@ -1,5 +1,5 @@
-👋 Hi, I’m Rasul
+👋 Hi, my name is Rasul
 
-Here I carefully store and develop my SPA (and not SPA) applications.
+Here I carefully store and develop my applications
 
-❤️ React, TS, Node.js
+❤️ JS, TS, React, Node.js
