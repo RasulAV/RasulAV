@@ -2,4 +2,4 @@
 
 Here I carefully store and develop my SPA (and not SPA) applications.
 
-❤️ React, JS, Node.js
+❤️ React, TS, Node.js
